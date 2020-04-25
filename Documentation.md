@@ -15,11 +15,13 @@ After the installation of the operating system, the subvolumes automatically cre
 
 So the layout is something like this
 
->Main Volume (ID 5)
->|
->|--- @ (Subvolume ID 257)
->|
->|--- @home (Subvolume ID 258)
+```
+Main Volume (ID 5)
+|
+|--- @ (Subvolume ID 257)
+|
+|--- @home (Subvolume ID 258)
+```
 
 **Important Note: If you are installing Arch from scratch or want to reshape your default BTRFS layout, you can check out this tips [https://github.com/egara/arch-btrfs-installation](https://github.com/egara/arch-btrfs-installation).**
 
@@ -46,13 +48,15 @@ Create a new subvolume called **snapshots** at top level (as you can see above) 
     
 The final layout will be:
 
->Main Volume (ID 5)
->|
->|--- @ (Subvolume ID 257)
->|
->|--- @home (Subvolume ID 258)
->|
->|--- snapshots (Subvolume ID 271)
+```
+Main Volume (ID 5)
+|
+|--- @ (Subvolume ID 257)
+|
+|--- @home (Subvolume ID 258)
+|
+|--- snapshots (Subvolume ID 271)
+```
 
 <img src="./images/screen-5.png" alt="drawing" width="1420"/>
 
@@ -75,7 +79,6 @@ If you want **Buttermanager** creates a snapshot of your **root** partition ever
 - *Snapshot prefix*: **root**
 
 >Please, use always different prefixes for different subvolumes (prefixes shouldn't even include words contained in other prefixes, i.e. in this example, you should never include root word in other prefixes).
->
 
 <img src="./images/screen-8.png" alt="drawing" width="1420"/>
 
