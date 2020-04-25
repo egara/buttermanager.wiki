@@ -11,7 +11,7 @@ For the purpose of this documentation, we are going to suppose that we have inst
 
 After the installation of the operating system, the subvolumes automatically created are two (**@** and **@home**) as you can see in the screenshot below:
 
-<img src="./images/screen-1.png" alt="drawing"/>
+<img src="./images/screen-1.png" alt="drawing" width="1420"/>
 
 So the layout is something like this
 
