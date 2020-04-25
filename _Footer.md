@@ -1,0 +1,1 @@
+Buttermanager is Free and Open Source Software
