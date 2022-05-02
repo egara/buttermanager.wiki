@@ -4,7 +4,7 @@
 ButterManager is a BTRFS tool for managing snapshots, balancing filesystems and upgrading the system safetly.
 
 ## Version ##
-2.2
+2.4.3
 
 ## Caveats ##
 - For using ButterManager, it is important to have a **good BTRFS structure in your filesystem**. If you want some tips and more information, you can [read
@@ -91,6 +91,29 @@ Or
 Those are only examples. Use the package manager you have installed for AUR. Once ButterManager is installed, you will be able to run it using the icon created in the main menu.
 
 ## Changelog
+
+### Version 2.4.3
+- Issue #31 fixed. Preventing errors when calculating diffs against root directly.
+- Issue #33 fixed. Refreshing filesystem statistics when user changes filesystem within combobox.
+- Issue #45 fixed. Changing yaml.load method to yaml.safe_load because pyyaml library requires it since version 5.4.
+
+### Version 2.4.2
+- Minor changes in order to improve the package and preparing all to publish ButterManager in Fedora. Thanks Michel Alexandre Salim!
+
+### Version 2.4.1
+- Issue #32 fixed. ButterManager crashed when it was installed for the first time.
+
+### Version 2.4
+- Delete log icon button fixed.
+- Issue #28 fixed. There is an error for Plasma Desktop (and PyQT5) when the file explorer is opened and the user tries to select a directory when setting subvolumes up. Only for this case, TK will be used as workaround.
+- 'Don't remove snapshots' and 'Snapshots to keep' parameters are not global anymore. The user will be able to configure them per subvolume.
+- Now, when user deletes a specific snapshot, the log related to it will be removed too if it exists.
+
+### Version 2.3
+- Thanks to Fedora guys (Neal Gompa @Conan-Kudo and Michel Alexandre Salim @michel-slm) ButterManager has been restructured in order to be packaged for Fedora. Because of that, now the application won't need to be installed within a virtual environment so the package installation footprint will be very much smaller.
+- Two new installation methods have been created for users who wants to install ButterManager from source code: [native and venv](https://github.com/egara/buttermanager/tree/master/install). The first one is the recommended but the second one is still supported just in case native installation doesn't work properly.
+- Issue #26 fixed: Now, the **Upgrade with snapshots** button creates snapshots and removes the old ones if needed.
+- All the fast action buttons are disabled when a critical operation is executing.
 
 ### Version 2.2
 - More stability. Some bugs have been fixed and ButterManager should not crashed after upgrading the system.
