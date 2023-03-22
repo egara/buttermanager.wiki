@@ -23,7 +23,7 @@ Main Volume (ID 5)
 |--- @home (Subvolume ID 258)
 ```
 
-**Important Note: If you are installing Arch from scratch or want to reshape your default BTRFS layout, you can check out this tips [https://github.com/egara/arch-btrfs-installation](https://github.com/egara/arch-btrfs-installation).**
+**Important Note: If you are installing Arch from scratch or want to reshape your default BTRFS layout, you can check out these tips [https://github.com/egara/arch-btrfs-installation](https://github.com/egara/arch-btrfs-installation).**
 
 ## Mounting main volume (ID 5)
 In order to manage in a proper way all the snapshots created and make things easier if you want to rollback your system to a previous snapshot, we are going to mount the main BTRFS volume in **/mnt/defvol** directory. For this, you first has to create this directory.
